@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">task_2.1p_thomas_storry_222379878</string>
+
+    <string-array name="all_units">
+        <item>Currency: USD</item>
+        <item>Currency: AUD</item>
+        <item>Currency: EUR</item>
+        <item>Currency: JPY</item>
+        <item>Currency: GBP</item>
+
+        <item>Fuel: MPG</item>
+        <item>Fuel: km/L</item>
+        <item>Distance: Nautical Mile</item>
+        <item>Distance: Kilometer</item>
+
+        <item>Volume: US Gallon</item>
+        <item>Volume: Liter</item>
+
+        <item>Temp: Celsius</item>
+        <item>Fahrenheit</item>
+        <item>Temp: Kelvin</item>
+    </string-array>
+</resources>
